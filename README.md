@@ -27,10 +27,10 @@ Sou desenvolvedor full stack júnior na **Roxo.ai**, onde trabalho no desenvolvi
 
 ## Contato
 
-<a href="https://www.linkedin.com/in/SEU-USUARIO">
+<a href="https://www.linkedin.com/in/rafaeltrevizoli">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
 </a>
-<a href="mailto:SEU-EMAIL">
+<a href="mailto:rafaeltrevizolidasilva@gmail.com">
   <img src="https://skillicons.dev/icons?i=gmail" alt="E-mail" />
 </a>
 
