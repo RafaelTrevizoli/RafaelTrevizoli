@@ -8,11 +8,7 @@
 
 ## Sobre mim
 
-Sou desenvolvedor full stack júnior na **Roxo.ai**, onde trabalho no desenvolvimento de um ERP, com Laravel e Vue no dia a dia.
-
-- 💼 Hoje: back-end em PHP/Laravel e front-end em Vue
-- 🌱 Sempre aprendendo stacks novas e aprimorando minha forma de pensar em software
-- 🐧 Usuário de Linux
+Engenheiro de Software na **Roxo.ai**, onde trabalho no desenvolvimento de um ERP com foco em controle e automatização empresarial.
 
 ## Linguagens e ferramentas
 
@@ -33,13 +29,6 @@ Sou desenvolvedor full stack júnior na **Roxo.ai**, onde trabalho no desenvolvi
 <a href="mailto:rafaeltrevizolidasilva@gmail.com">
   <img src="https://skillicons.dev/icons?i=gmail" alt="E-mail" />
 </a>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RafaelTrevizoli/RafaelTrevizoli/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RafaelTrevizoli/RafaelTrevizoli/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/RafaelTrevizoli/RafaelTrevizoli/output/github-contribution-grid-snake.svg" alt="Animação da cobrinha no gráfico de contribuições" />
-  </picture>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=E20612&section=footer" width="100%" alt="" />
 </div>
